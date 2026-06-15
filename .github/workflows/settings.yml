@@ -1,4 +1,4 @@
-name: Git Monitoring & Scanning (Reusable)
+name: DeepCodePro-app
 
 on:
   workflow_call:
